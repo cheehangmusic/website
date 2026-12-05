@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Chee-Hang See</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="nav-container">
+    <a href="index.html" class="brand-group">
+      <span class="brand-title">Chee-Hang See</span>
+      <span class="brand-subtitle">Pianist &bull; Conductor &bull; Composer</span>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="biography.html">Biography</a></li>
+        <li><a href="media.html">Media</a></li>
+        <li><a href="teaching.html">Teaching &amp; Masterclasses</a></li>
+        <li><a href="compositions.html">Compositions</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="page-header">
+  <h1>Contact</h1>
+  <p>Performances, Masterclasses, Commissions &amp; General Inquiries</p>
+</div>
+
+<section class="container">
+  <div class="split-grid">
+    <div>
+      <h2 class="section-title">Send a Message</h2>
+      <p style="margin-bottom: 1.5rem;">
+        For concert engagements, conducting, ad-hoc masterclasses, commissions, or sheet music inquiries, please use the form below or connect via WhatsApp.
+      </p>
+
+      <form name="studio-contact" method="POST" data-netlify="true" class="contact-form">
+        <input type="hidden" name="form-name" value="studio-contact">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="first-name">First Name *</label>
+            <input type="text" id="first-name" name="first-name" required>
+          </div>
+          <div class="form-group">
+            <label for="last-name">Last Name *</label>
+            <input type="text" id="last-name" name="last-name" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="topic">Inquiry Topic</label>
+          <select id="topic" name="topic">
+            <option value="Masterclass / Ad-Hoc Coaching">Ad-Hoc Masterclass / Pre-Audition Coaching</option>
+            <option value="Performance / Conducting">Concert Performance / Conducting</option>
+            <option value="Sheet Music / Commission">Sheet Music / Commission</option>
+            <option value="General / Future Updates">General Inquiry / Future Studio Updates</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message *</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+      </form>
+    </div>
+
+    <div>
+      <div class="card" style="margin-bottom: 1.5rem;">
+        <h3>Direct Messaging &amp; Socials</h3>
+        <p>Prefer messaging directly? Reach Chee-Hang’s studio assistant on WhatsApp or follow recent performances online.</p>
+        <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+          <a href="https://wa.me/18437350656" target="_blank" rel="noopener" class="btn btn-whatsapp" style="text-align: center;">Message on WhatsApp +1 (843) 735-0656</a>
+          <a href="https://www.instagram.com/cheehangpiano/" target="_blank" rel="noopener" class="btn btn-navy" style="text-align: center;">Instagram (@cheehangpiano)</a>
+          <a href="https://www.facebook.com/cheehangpiano/" target="_blank" rel="noopener" class="btn btn-navy" style="text-align: center;">Facebook (@cheehangpiano)</a>
+          <a href="https://www.youtube.com/c/cheehangsee" target="_blank" rel="noopener" class="btn btn-navy" style="text-align: center;">YouTube Channel</a>
+        </div>
+      </div>
+
+      <img src="images/CH Teaching Photo.jpg" alt="Chee-Hang See" class="featured-photo">
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div>&copy; 2026 Chee-Hang See. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="https://www.instagram.com/cheehangpiano/" target="_blank" rel="noopener">Instagram (@cheehangpiano)</a>
+      <a href="https://www.facebook.com/cheehangpiano/" target="_blank" rel="noopener">Facebook (@cheehangpiano)</a>
+      <a href="https://www.youtube.com/c/cheehangsee" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.sheetmusicplus.com/en/category/publishers/c/chee-hang/" target="_blank" rel="noopener">Sheet Music Plus</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
