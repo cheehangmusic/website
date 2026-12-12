@@ -340,6 +340,66 @@ nav a.active {
   margin-bottom: 1.25rem;
 }
 
+/* Instagram preview cards (static, no third-party embed script) */
+.ig-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ig-card:hover {
+  transform: translateY(-3px);
+}
+
+.ig-card .ig-thumb {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: #000;
+}
+
+.ig-card .ig-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.ig-card .ig-play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  padding-left: 4px;
+}
+
+.ig-card .ig-caption {
+  padding: 1.1rem 1.25rem 0.4rem;
+  color: var(--text-main);
+}
+
+.ig-card .ig-link {
+  padding: 0 1.25rem 1.1rem;
+  color: var(--gold-hover);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
 /* Video Embeds */
 .video-wrapper {
   position: relative;
