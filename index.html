@@ -55,7 +55,7 @@
 </header>
 
 <section class="hero">
-  <img src="images/Banner.jpg" alt="Chee-Hang See at the piano" class="hero-bg">
+  <img width="4992" height="2553" src="images/Banner.jpg" alt="Chee-Hang See at the piano" class="hero-bg">
   <div class="hero-overlay">
     <div class="hero-content">
       <h1>Chee-Hang See</h1>
@@ -92,7 +92,7 @@
         Singaporean <strong>Chee-Hang See</strong> is a prize-winning pianist, composer, conductor, and educator. He has appeared as a concerto soloist, chamber musician, and recitalist with orchestras and in international festivals across Europe, Asia, North America, and South America, and is a Silver Medalist in the Global Music Awards for his Centaur Records album <em>Spanish Journey</em>.
       </p>
       <p style="margin-bottom: 1.5rem;">
-        Chee-Hang holds degrees and diplomas from the Cleveland Institute of Music, College of Charleston, Associated Board of the Royal Schools of Music (ABRSM), Trinity College London, and the National University of Singapore (erhu). He presents lectures, workshops, and ad-hoc masterclasses in Singapore and internationally.
+        Chee-Hang holds degrees and diplomas from the Cleveland Institute of Music, College of Charleston, Associated Board of the Royal Schools of Music (ABRSM), Trinity College London, and the National University of Singapore (erhu), and is a Fellow of the Conductors' Institute of South Carolina. He presents lectures, workshops, and masterclasses in Singapore and internationally.
       </p>
       <div class="btn-group">
         <a href="biography.html" class="btn btn-navy">Full Biography</a>
@@ -100,7 +100,7 @@
       </div>
     </div>
     <div>
-      <img src="images/CH2024.jpg" alt="Chee-Hang See portrait" class="featured-photo">
+      <img width="683" height="1024" src="images/CH2024.jpg" alt="Chee-Hang See portrait" class="featured-photo">
     </div>
   </div>
 </section>
@@ -138,7 +138,7 @@
 
 <footer>
   <div class="footer-inner">
-    <div>&copy; 2026 Chee-Hang See. All rights reserved.</div>
+    <div>&copy; <span id="year">2026</span> Chee-Hang See. All rights reserved.</div>
     <div class="footer-links">
       <a href="https://www.instagram.com/cheehangpiano/" target="_blank" rel="noopener">Instagram (@cheehangpiano)</a>
       <a href="https://www.facebook.com/cheehangpiano/" target="_blank" rel="noopener">Facebook (@cheehangpiano)</a>
@@ -149,5 +149,6 @@
   </div>
 </footer>
 
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
