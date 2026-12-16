@@ -1,3 +1,4 @@
+img { max-width: 100%; height: auto; }
 :root {
   --bg-ivory: #FAF8F5;
   --bg-card: #FFFFFF;
@@ -290,6 +291,7 @@ nav a.active {
 
 .featured-photo {
   width: 100%;
+  height: auto;
   border-radius: 6px;
   box-shadow: var(--shadow);
   border: 1px solid var(--border-subtle);
